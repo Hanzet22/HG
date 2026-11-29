@@ -182,6 +182,8 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|favicon.ico|icon.svg|robots.txt|sitemap.xml).*)",
+    // The homepage is a public static document; skip the edge rate-limit
+    // function entirely for the highest-traffic navigation route.
+    "/((?!$|_next/static|_next/image|favicon.ico|icon.svg|robots.txt|sitemap.xml).*)",
   ],
 };
