@@ -19,7 +19,7 @@ Before this change, both the homepage and the legacy catch-all endpoint explicit
 
 The public pages are now generated at build time:
 
-- `/` is prerendered by `src/pages/index.ts`.
+- `/` is prerendered by `src/pages/index.astro`, which emits the existing `Index.html` source as static HTML.
 - `/[...legacy]` uses `getStaticPaths()` to emit the known HTML documents, CSS, and JavaScript.
 - `/api/system.json` remains dynamic and uncached because it intentionally reports a fresh timestamp.
 - Astro remains in server output mode because the system API endpoint still needs runtime execution.
