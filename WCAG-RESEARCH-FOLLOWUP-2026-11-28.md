@@ -7,8 +7,8 @@
 
 ## 1. New motion/HCI evidence and its limits
 
-### Ordinary web-interface evidence remains sparse
-A focused Firecrawl research-index search for reduced-motion and vestibular accessibility in ordinary websites/mobile apps did not surface a strong controlled study that tests common portfolio-page animations directly. Most high-ranking motion-sickness evidence remains clinical or VR-based. This is an evidence gap, not evidence that ordinary web motion is harmless.
+### Ordinary web-interface motion evidence is limited but not absent
+The initial focused search did not surface a strong controlled study of ordinary website motion. A later broader Undermind HCI search found Alzahrani et al. (2022), a direct web-task experiment testing an irrelevant rotating logo/image during six ordinary website tasks. The small study found longer pooled task durations with the rotating object and a small completion-rate difference, with reporting inconsistencies and a narrow autistic sample. This is direct evidence about irrelevant decorative rotation, not all animation, and it does not define a universal safe-motion threshold. Clinical and VR studies remain background evidence only.
 
 ### Motion in a moving-vehicle HCI environment
 - **Wang et al. (2026), “Does Motion Intensity Impair Cognition in HCI? The Critical Role of Physical Motion-Visual Target Directional Congruency,”** arXiv:2601.12884. The full-text passages describe a within-subject experiment using a six-degree-of-freedom motion platform and a visual direction-judgment task. Forty participants were recruited; valid behavioral data from 39 were analyzed. Lateral physical-motion interference predicted slower responses, while congruent motion cues predicted faster responses. The detrimental effect of lateral interference was stronger among participants with higher motion-sickness susceptibility. This is a preprint and an in-vehicle motion-platform experiment, not a website or scrolling-animation study. It cannot supply a safe animation threshold for HG.
