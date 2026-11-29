@@ -7,6 +7,7 @@ const pagesRoot = path.join(root, "src/pages");
 const astroConfig = await readFile(path.join(root, "astro.config.mjs"), "utf8");
 const homepage = await readFile(path.join(pagesRoot, "index.ts"), "utf8");
 const legacyRoute = await readFile(path.join(pagesRoot, "[...legacy].ts"), "utf8");
+const statusApi = await readFile(path.join(pagesRoot, "api/system.json.ts"), "utf8");
 
 assert.match(astroConfig, /output:\s*["']server["']/,
   "Keep server output because the system API endpoint is dynamic.");
@@ -49,6 +50,8 @@ for (const file of pageFiles) {
 
 assert.deepEqual(dynamicRoutes, ["src/pages/api/system.json.ts"],
   "Only the generated system-status API should require per-request SSR.");
+assert.match(statusApi, /Access-Control-Allow-Origin.*\*/,
+  "The public status endpoint must allow the separate companion site to read it.");
 
 const nextPage = await readFile(path.join(root, "HyperGaruda-Next/app/page.tsx"), "utf8");
 const nextStatus = await readFile(
