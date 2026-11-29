@@ -38,8 +38,8 @@ for (const [, identifier, relativePath] of imports) {
   }
 }
 
-if (!route.includes("export const prerender = false") || !route.includes("legacyResponse(url.pathname)")) {
-  throw new Error("The Astro SSR catch-all route is missing or no longer delegates to legacyResponse().");
+if (!route.includes("export const prerender = true") || !route.includes("getStaticPaths") || !route.includes("legacyResponse(url.pathname)")) {
+  throw new Error("The prerendered legacy catch-all route is missing static paths or no longer delegates to legacyResponse().");
 }
 
-console.log("Legacy asset checks passed: " + imports.length + " raw imports, " + htmlCount + " HTML routes, and the Astro SSR catch-all.");
+console.log("Legacy asset checks passed: " + imports.length + " raw imports, " + htmlCount + " HTML routes, and prerendered legacy route generation.");
