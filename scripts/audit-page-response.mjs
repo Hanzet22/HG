@@ -5,7 +5,7 @@ import path from "node:path";
 const root = process.cwd();
 const pagesRoot = path.join(root, "src/pages");
 const astroConfig = await readFile(path.join(root, "astro.config.mjs"), "utf8");
-const homepage = await readFile(path.join(pagesRoot, "index.ts"), "utf8");
+const homepage = await readFile(path.join(pagesRoot, "index.astro"), "utf8");
 const legacyRoute = await readFile(path.join(pagesRoot, "[...legacy].ts"), "utf8");
 const statusApi = await readFile(path.join(pagesRoot, "api/system.json.ts"), "utf8");
 
