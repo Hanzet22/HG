@@ -18,7 +18,8 @@
     "test:cvd:browser": "node scripts/test-cvd-browser.mjs",
     "check:legacy": "node scripts/check-legacy-assets.mjs",
     "check:media": "node scripts/audit-media-accessibility.mjs",
-    "check:motion": "node scripts/audit-motion-accessibility.mjs"
+    "check:motion": "node scripts/audit-motion-accessibility.mjs",
+    "check:response": "node scripts/audit-page-response.mjs"
   },
   "dependencies": {
     "@astrojs/check": "latest",
