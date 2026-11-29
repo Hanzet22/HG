@@ -50,4 +50,22 @@ for (const file of pageFiles) {
 assert.deepEqual(dynamicRoutes, ["src/pages/api/system.json.ts"],
   "Only the generated system-status API should require per-request SSR.");
 
-console.log("Page response audit passed: public portfolio pages are prerendered; only /api/system.json remains dynamic.");
+const nextPage = await readFile(path.join(root, "HyperGaruda-Next/app/page.tsx"), "utf8");
+const nextStatus = await readFile(
+  path.join(root, "HyperGaruda-Next/app/components/AstroCoreStatus.tsx"),
+  "utf8",
+);
+const nextProxy = await readFile(path.join(root, "HyperGaruda-Next/proxy.ts"), "utf8");
+
+assert.doesNotMatch(nextPage, /force-dynamic|async function Home|await getSystemStatus/,
+  "The Next.js link hub must not force dynamic rendering or wait for the Astro status API.");
+assert.match(nextPage, /AstroCoreStatus/,
+  "The link hub must use the deferred Astro status component.");
+assert.match(nextStatus, /useEffect/,
+  "The Astro status check must run after the initial page render.");
+assert.match(nextStatus, /cache:\\s*"no-store"/,
+  "The live status request must remain fresh and must not be cached.");
+assert.ok(nextProxy.includes("(?!$|_next/static"),
+  "The public homepage must bypass the Netlify Edge rate-limit proxy.");
+
+console.log("Page response audit passed: Astro public routes and the Next.js homepage are prerenderable; only the Astro system API remains dynamic.");
