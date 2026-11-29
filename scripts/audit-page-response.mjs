@@ -63,7 +63,7 @@ assert.match(nextPage, /AstroCoreStatus/,
   "The link hub must use the deferred Astro status component.");
 assert.match(nextStatus, /useEffect/,
   "The Astro status check must run after the initial page render.");
-assert.match(nextStatus, /cache:\\s*"no-store"/,
+assert.match(nextStatus, /cache:\s*"no-store"/,
   "The live status request must remain fresh and must not be cached.");
 assert.ok(nextProxy.includes("(?!$|_next/static"),
   "The public homepage must bypass the Netlify Edge rate-limit proxy.");
