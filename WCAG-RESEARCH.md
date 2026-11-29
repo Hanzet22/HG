@@ -59,6 +59,16 @@ WCAG 2.3.1 is the normative conformance criterion. The actual media must be eval
 
 ### Cognitive accessibility and user participation
 
+### Direct web-interface motion evidence (HCI, not clinical evidence)
+
+- **Alzahrani et al. (2022), “Impact of Animated Objects on Autistic and Non-autistic Users.”** A web-task experiment compared ordinary website tasks with and without an irrelevant rotating logo/image. Pooled tasks took longer with animation (146.82 s vs 107.13 s; reported p=.001); completion was 0.97 vs 0.99 (reported p=.04), while error differences were not significant. One autistic participant withdrew because rotating images caused significant medical problems; the comparison sample was small and limited to speaking autistic participants diagnosed at support level 1. This supports removing irrelevant decorative rotation, not a blanket claim that all purposeful animation is harmful. DOI: https://doi.org/10.1145/3510458.3513007.
+
+### Additional cognitive-accessibility evidence
+
+- **Karreman et al. (2007), “Accessible Website Content Guidelines for Users with Intellectual Disabilities.”** In a 40-person website comparison, easy-to-read content improved comprehension for participants with intellectual disabilities without reducing the comparison group's effectiveness; it did not improve reading time or reduce assistance. DOI: https://doi.org/10.1111/J.1468-3148.2006.00353.X.
+- **Wessel et al. (2021), “WCAG and Dyslexia — Improving the Search Function of Websites for Users With Dyslexia.”** A 102-person preference study of search mock-ups supported autocomplete, spelling-tolerant search, correction feedback and avoiding all-caps; it did not test live task performance. DOI: https://doi.org/10.1145/3473856.3473867.
+- **Petrie and Mahtar (2019), “Effects of Menu Organization and Visibility on Web Navigation for People with Dyslexia.”** An eye-tracking study with 64 participants found unified menus reduced scanning and revisits, but not task performance; one website and a student-heavy sample limit generalization. DOI: https://doi.org/10.1007/978-3-030-29381-9_8.
+
 - **Gartland et al. (2022), “The State of Web Accessibility for People with Cognitive Disabilities: A Rapid Evidence Assessment.”** This review included 45 studies, with a mix of qualitative, mixed-methods, quasi-experimental and experimental work. Reported barriers included text-heavy content, search and selection effort, navigation/interaction friction, and poor relevance. The authors note that few studies convincingly tested intervention effectiveness and recommend meaningful participation, phased iteration and feedback from people with cognitive disabilities. These findings are not uniform traits or prescriptions for every person with a diagnosis. DOI: https://doi.org/10.3390/bs12020026.
 
 **Cautious engineering extrapolation:** use clear headings, predictable navigation, plain instructions, visible status wording, consistent controls, and user-controlled presentation. Keep full information available rather than assuming all users want simplified or shortened content. Test with people who use the interface.
