@@ -16,6 +16,9 @@ export const GET: APIRoute = () => {
       headers: {
         "Content-Type": "application/json; charset=utf-8",
         "Cache-Control": "no-store",
+        // This endpoint contains public status metadata only; allow the
+        // separate Next.js companion to request it after its page loads.
+        "Access-Control-Allow-Origin": "*",
       },
     },
   );
