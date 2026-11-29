@@ -55,6 +55,32 @@ Do not treat those values as a representative performance score. After a future 
 - FCP and LCP on mobile and desktop
 - First-visit versus repeat-visit results
 
+## Next.js companion response-path finding
+
+A separate 24-hour Netlify observability query for `hypergaruda-next` reported 15 homepage requests, with p50 around 2.96 s, p75 around 5.50 s, p90 around 5.95 s, and p99 around 7.76 s. All 15 requests invoked both a serverless function and an edge function. This is still a small sample and measures Netlify edge response duration, not browser TTFB.
+
+The source inspection found that `HyperGaruda-Next/app/page.tsx` forced dynamic rendering and awaited a `cache: "no-store"` request to the Astro `/api/system.json` endpoint before returning the page. This cross-site status check was on the critical path.
+
+Implemented in the repository:
+
+- Removed the homepage's `force-dynamic` setting and server-side status fetch.
+- Added `AstroCoreStatus.tsx`, which checks the live Astro status in a client-side effect after the initial page render.
+- Kept the status request uncached so its timestamp remains fresh; the request no longer blocks the page's initial HTML.
+- Excluded the public homepage from the Next proxy matcher so its edge rate-limit function does not run for `/`.
+- Extended `check:response` to guard both Astro and Next response paths.
+
+Expected effect: Next's link hub can be statically rendered and delivered from the CDN, with Astro status loaded afterward. The homepage also avoids the edge proxy. The actual improvement remains unmeasured until an approved deploy and repeatable browser tests.
+
+## Updated Netlify observation (24-hour window)
+
+| Site / URL | Requests | Function invocations | Edge function invocations | p50 response duration |
+|---|---:|---:|---:|---:|
+| Astro `/` | 2 | 2 | 0 | 1.35 s |
+| Astro `/api/system.json` | 16 | 16 | 0 | 1.04 s |
+| Next `/` | 15 | 15 | 15 | 2.96 s |
+
+The Astro homepage's 2-request sample and Next homepage's 15-request sample are not statistically robust. The API endpoint's p50/p75/p90 were approximately 1.04/1.19/1.25 seconds. Treat these as diagnostic observations, not performance guarantees.
+
 ## Measurement targets
 
 Use web.dev's TTFB guidance as a rough diagnostic target: aim for a good 75th-percentile TTFB near or below 800 ms, while evaluating FCP/LCP as the user-facing outcomes. TTFB itself is not a Core Web Vital.
@@ -73,4 +99,4 @@ Use web.dev's TTFB guidance as a rough diagnostic target: aim for a good 75th-pe
 2. Inspect generated `dist/` output and confirm the expected routes are files rather than function-rendered pages.
 3. Add a repeatable TTFB/FCP/LCP smoke benchmark for the branch preview.
 4. Only consider CDN caching for dynamic routes if they become safe to cache; keep personalized or sensitive responses private and uncached.
-5. Review the Next companion's request interception separately before changing it.
+5. After deployment approval, compare both sites again and confirm the static routes no longer invoke their SSR functions.
