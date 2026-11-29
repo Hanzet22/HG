@@ -92,6 +92,21 @@ Use web.dev's TTFB guidance as a rough diagnostic target: aim for a good 75th-pe
 - Astro on Netlify: https://docs.netlify.com/build/frameworks/framework-setup-guides/astro/
 - Netlify advanced caching with Astro: https://developers.netlify.com/guides/how-to-do-advanced-caching-and-isr-with-astro/
 - web.dev TTFB optimization: https://web.dev/articles/optimize-ttfb
+- Next.js Proxy matcher: https://nextjs.org/docs/app/api-reference/file-conventions/proxy
+
+## Validation result
+
+GitHub Actions run #142 completed successfully on code commit `de84256acaf5ca67fee4e3bad3cb9bd0123a99c9`:
+
+- Page-response architecture audit passed.
+- Legacy asset registry and embedded-media audits passed.
+- Astro type/content checks and production build passed.
+- Chromium, Firefox, WebKit, and axe browser smoke tests passed.
+- Next companion lint and production build passed.
+
+The branch subsequently received a documentation-only update; no application code changed after the tested commit.
+
+No Netlify deployment was performed. The latest published production deploys for both `hypergaruda` and `hypergaruda-next` remain the existing November 26 deploys. The performance changes are therefore committed and CI-validated, but not yet live or re-measured in production.
 
 ## Next steps
 
