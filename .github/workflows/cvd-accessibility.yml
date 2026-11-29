@@ -11,6 +11,7 @@ on:
       - "scripts/**"
       - "src/lib/legacy-assets.ts"
       - "src/pages/**"
+      - "astro.config.mjs"
       - "legacy/**"
       - "Index.html"
       - "About.html"
@@ -73,6 +74,9 @@ jobs:
 
       - name: Audit reduced-motion accessibility source
         run: npm run check:motion
+
+      - name: Audit static page response strategy
+        run: npm run check:response
 
       - name: Check legacy asset registry
         run: npm run check:legacy
