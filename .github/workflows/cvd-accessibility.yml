@@ -71,6 +71,9 @@ jobs:
       - name: Run CVD accessibility source audit
         run: node scripts/audit-cvd-adaptation.mjs
 
+      - name: Audit reduced-motion accessibility source
+        run: npm run check:motion
+
       - name: Check legacy asset registry
         run: npm run check:legacy
 
