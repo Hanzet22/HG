@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   },
   description:
     "HyperGaruda's personal link hub for portfolio, social media, education, contact, organization, websites, and project roadmap.",
+  verification: {
+    google: "V2-tZd4kwVv8Nhnmo6Z5OQz6_6gfd4bBgVCAhVWbLhw",
+  },
   applicationName: "HyperGaruda Link Hub",
   keywords: [
     "HyperGaruda",
