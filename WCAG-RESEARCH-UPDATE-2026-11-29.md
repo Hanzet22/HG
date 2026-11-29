@@ -87,6 +87,9 @@ W3C sources: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [COGA usable content](ht
 - Keep status labels and shape cues; preserve underlined inline links.
 - Keep theme and display adjustments user-controlled and consistent across all interface elements.
 - The current portfolio source tree does not contain a dedicated data-visualization/chart component; chart-specific implementation is a future requirement if charts are introduced, not a claim about existing functionality.
+- The Astro portfolio's page-entry/reveal animations are one-shot and have reduced-motion overrides; the shared runtime listens for live system preference changes and stops in-flight GSAP motion.
+- The Next companion's basic entrance effects are one-shot. Its more intensive, repeating Advanced FX pack is opt-in and off by default; the final `prefers-reduced-motion: reduce` rule disables all CSS animations and minimizes transitions regardless of the toggle.
+- Added `scripts/audit-motion-accessibility.mjs` and `npm run check:motion`; CI now verifies Astro live reduced-motion handling, known page/dialog overrides, Next reduced-motion overrides, and opt-in Advanced FX.
 - The media source inventory is separate: markup checks do not replace inspection of actual audio and video content.
 
 ## 5. Research method and limitations
