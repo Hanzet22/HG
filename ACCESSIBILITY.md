@@ -49,6 +49,7 @@ This document records source-level remediation and static checks. It is not a fo
 
 ## Source-level verification completed
 - The optional CVD display-support panel exposes ten P00–P09 presentation profiles and three visual-emphasis levels.
+- Added `scripts/audit-motion-accessibility.mjs` (`npm run check:motion`) to verify live Astro reduced-motion handling, reduced-motion overrides for page/dialog animations, Next.js reduced-motion CSS, and opt-in Advanced FX defaults.
 - The six clinical-name profiles are explicitly non-diagnostic preference labels; no subtype-specific hue transformation or global filter is applied.
 - Response-speed status markers retain visible text and add distinct shapes; inline links in main-content paragraphs receive underlines.
 - Preference storage is local to the browser; no preference telemetry or medical-data collection is implemented.
