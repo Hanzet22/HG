@@ -143,6 +143,10 @@ Playwright now includes a live preference-change regression on `/projects.html`.
 Research on cognitive accessibility and blind-user barriers supports testing with disabled people and reducing unnecessary cognitive burden. Research on automated evaluation also cautions against treating tool scans as a substitute for human evaluation. These studies inform inclusive engineering practice; they are not normative WCAG criteria.
 
 - Gartland et al. (2022), [The State of Web Accessibility for People with Cognitive Disabilities: A Rapid Evidence Assessment](https://doi.org/10.3390/bs12020026).
+- Alzahrani et al. (2022), [Impact of Animated Objects on Autistic and Non-autistic Users](https://doi.org/10.1145/3510458.3513007), a web-task experiment finding longer task durations with irrelevant rotating imagery in a small sample.
+- Karreman et al. (2007), [Accessible Website Content Guidelines for Users with Intellectual Disabilities](https://doi.org/10.1111/J.1468-3148.2006.00353.X), a controlled comparison where easy-to-read website content improved comprehension but not reading time.
+- Wessel et al. (2021), [WCAG and Dyslexia — Improving the Search Function of Websites for Users With Dyslexia](https://doi.org/10.1145/3473856.3473867), a mock-up preference study of search features.
+- Petrie and Mahtar (2019), [Effects of Menu Organization and Visibility on Web Navigation for People with Dyslexia](https://doi.org/10.1007/978-3-030-29381-9_8), an eye-tracking study of menu layouts.
 - Savolainen and Kujala (2024), [Testing Two Online Symptom Checkers With Vulnerable Groups](https://doi.org/10.2196/45275), a 13-person usability study identifying terminology, choice overload and unclear input/navigation problems.
 - Dam et al. (2023), [Bridging the gap in healthcare](https://doi.org/10.3389/fpubh.2023.1194892), a 20-person focus-group and prototype study involving adults with intellectual disabilities.
 - Raymaker et al. (2019), [Development of the AASPIRE Web Accessibility Guidelines for Autistic Web Users](https://doi.org/10.1089/aut.2018.0020), a participatory website development and evaluation study.
