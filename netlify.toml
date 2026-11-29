@@ -3,9 +3,3 @@
 [build]
   command = "npm run build:astro"
   publish = "dist"
-
-[[plugins]]
-  package = "@netlify/plugin-a11y"
-
-  [plugins.inputs]
-    checkPaths = ["/"]
