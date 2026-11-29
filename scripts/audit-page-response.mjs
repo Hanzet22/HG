@@ -33,7 +33,7 @@ async function collectFiles(directory) {
   for (const entry of entries) {
     const fullPath = path.join(directory, entry.name);
     if (entry.isDirectory()) files.push(...await collectFiles(fullPath));
-    else if (/\\.(astro|ts|tsx|js)$/.test(entry.name)) files.push(fullPath);
+    else if (/\.(astro|ts|tsx|js)$/.test(entry.name)) files.push(fullPath);
   }
   return files;
 }
@@ -42,7 +42,7 @@ const pageFiles = await collectFiles(pagesRoot);
 const dynamicRoutes = [];
 for (const file of pageFiles) {
   const source = await readFile(file, "utf8");
-  if (/export const prerender\\s*=\\s*false/.test(source)) {
+  if (/export const prerender\s*=\s*false/.test(source)) {
     dynamicRoutes.push(path.relative(root, file).split(path.sep).join("/"));
   }
 }
