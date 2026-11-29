@@ -2,12 +2,14 @@
 
 **Repository:** `Hanzet22/HG`  
 **Working branch:** `portfolio-setup`  
-**Research date:** 2026-11-28  
+**Research date:** 2026-11-29  
 **Target:** WCAG 2.2 Level A and AA, with selected stricter practices where useful.
 
 This document separates normative WCAG requirements, empirical accessibility research, and cautious design extrapolations. It is not medical advice, a clinical assessment, or a conformance certification.
 
-**Latest evidence and engineering addendum:** [WCAG research update — 2026-11-28](WCAG-RESEARCH-UPDATE-2026-11-28.md) covers new PubMed/Europe PMC searches, recent clinical/HCI evidence, and the live reduced-motion runtime fix.
+**Latest evidence and engineering addendum:** [WCAG research update — 2026-11-28](WCAG-RESEARCH-UPDATE-2026-11-28.md) covers recent clinical/HCI evidence and the live reduced-motion runtime fix.
+
+**Cognitive and CVD evidence update — 2026-11-29:** [WCAG research update — 2026-11-29](WCAG-RESEARCH-UPDATE-2026-11-29.md) adds direct website usability studies, CVD chart/color-mode evidence, detailed WCAG/COGA mapping, and engineering priorities.
 
 **Follow-up evidence addendum:** [WCAG research follow-up — 2026-11-28](WCAG-RESEARCH-FOLLOWUP-2026-11-28.md) adds new motion/HCI and cognitive-web research, clarifies evidence limitations, and records the next media-validation steps.
 
@@ -74,7 +76,7 @@ WCAG 2.3.1 is the normative conformance criterion. The actual media must be eval
 
 The `cvd-a11y-hardening` branch contains a browser suite that has passed GitHub Actions run [46096066915](https://github.com/Hanzet22/HG/actions/runs/46096066915) at commit `5691bbb81144e7b21029d16908db588ac26404bd`. The suite covers 12 Astro routes, axe checks, 320px reflow, 200% text-size emulation, keyboard/dialog behavior, status semantics, forced-colors, reduced motion, and Chromium/Firefox/WebKit. That historical pass belongs to that branch and commit.
 
-The tested source and test tooling have now been ported selectively to `portfolio-setup`. The current branch passed GitHub Actions run [#103](https://github.com/Hanzet22/HG/actions/runs/46164000414) at commit `91d4781050645ec5207a34e24ef14d630cc584f8`, including dependency audit, source audits, Astro checks/build, browser tests in Chromium/Firefox/WebKit, Next lint/build, and the legacy-route smoke check. It has no Netlify deployment step.
+The tested source and test tooling have now been ported selectively to `portfolio-setup`. The current branch passed GitHub Actions run [#112](https://github.com/Hanzet22/HG/actions/runs/46166567393) at commit `585e9b2a051d5722faffd91cc6cbd81cd76918e8`, including dependency audit, CVD and media source audits, Astro checks/build, browser tests in Chromium/Firefox/WebKit with axe, Next lint/build, and the legacy-route smoke check. It has no Netlify deployment step.
 
 Still required after CI:
 1. Verify all six media players by actual playback, including captions, audio description/media alternatives and flashing analysis.
