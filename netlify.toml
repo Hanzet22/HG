@@ -1,10 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
   command = "npm run build:astro"
   publish = "dist"
 
 [[plugins]]
-  package = "netlify-plugin-a11y"
+  package = "@netlify/plugin-a11y"
 
   [plugins.inputs]
     checkPaths = ["/"]
-    timeout = 60000

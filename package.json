@@ -29,6 +29,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@netlify/plugin-a11y": "^1.0.0-beta.1",
     "@tailwindcss/postcss": "^4.3.3",
     "playwright": "^1.65.1",
     "postcss": "^8.5.30",
