@@ -143,6 +143,13 @@ Playwright now includes a live preference-change regression on `/projects.html`.
 Research on cognitive accessibility and blind-user barriers supports testing with disabled people and reducing unnecessary cognitive burden. Research on automated evaluation also cautions against treating tool scans as a substitute for human evaluation. These studies inform inclusive engineering practice; they are not normative WCAG criteria.
 
 - Gartland et al. (2022), [The State of Web Accessibility for People with Cognitive Disabilities: A Rapid Evidence Assessment](https://doi.org/10.3390/bs12020026).
+- Savolainen and Kujala (2024), [Testing Two Online Symptom Checkers With Vulnerable Groups](https://doi.org/10.2196/45275), a 13-person usability study identifying terminology, choice overload and unclear input/navigation problems.
+- Dam et al. (2023), [Bridging the gap in healthcare](https://doi.org/10.3389/fpubh.2023.1194892), a 20-person focus-group and prototype study involving adults with intellectual disabilities.
+- Raymaker et al. (2019), [Development of the AASPIRE Web Accessibility Guidelines for Autistic Web Users](https://doi.org/10.1089/aut.2018.0020), a participatory website development and evaluation study.
+- Kous and Polančič (2019), [Empirical Insights of Individual Website Adjustments for People with Dyslexia](https://doi.org/10.3390/s19102235), a six-person study where customization improved reported satisfaction but not average task success or speed.
+- Reen et al. (2019), [Usability of Health Information Websites Designed for Adolescents](https://doi.org/10.2196/11584), a systematic review of 25 studies and 2,621 participants.
+- Alonso-Virgós et al. (2026), [Exploring Web Accessibility and Usability for Users with ADHD](https://doi.org/10.9781/ijimai.2026.3563), an exploratory 26-adolescent study with reporting inconsistencies and no inferential statistical tests; interpret cautiously.
+- Alcaraz-Martínez et al. (2024/2025), [Enhancing statistical chart accessibility for people with low vision](https://doi.org/10.1007/s10209-024-01111-4), a mixed low-vision web-chart study that included four participants with CVD.
 - Power et al. (2012), [Guidelines are only half of the story: accessibility problems encountered by blind users on the web](https://doi.org/10.1145/2207676.2207736).
 - Vigo, Brown, and Conway (2013), [Benchmarking web accessibility evaluation tools: measuring the harm of sole reliance on automated tests](https://doi.org/10.1145/2461121.2461124).
 - Martins, Pereira, and Duarte (2024), [QualState: Finding Website States for Accessibility Evaluation](https://doi.org/10.1145/3677846.3677851), describes how interaction-dependent states in single-page applications can be missed when evaluation tools inspect only the initial DOM. This supports testing expanded/collapsed and other meaningful UI states; it is research evidence, not a WCAG requirement.
@@ -152,4 +159,4 @@ Research on cognitive accessibility and blind-user barriers supports testing wit
 
 ## WCAG 2.2 research and validation plan
 
-The current evidence map, clinical-literature boundaries, criteria matrix, and remaining validation tasks are maintained in [WCAG-RESEARCH.md](WCAG-RESEARCH.md). This document separates normative WCAG success criteria from empirical health/accessibility research. Clinical studies inform cautious presentation choices only; they do not diagnose users or certify the interface.
+The current evidence map, clinical-literature boundaries, criteria matrix, and remaining validation tasks are maintained in [WCAG-RESEARCH.md](WCAG-RESEARCH.md). The latest direct web usability and CVD chart/color-mode evidence is summarized in [WCAG-RESEARCH-UPDATE-2026-11-29.md](WCAG-RESEARCH-UPDATE-2026-11-29.md). This document separates normative WCAG success criteria from empirical health/accessibility research. Clinical studies inform cautious presentation choices only; they do not diagnose users or certify the interface.
